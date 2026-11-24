@@ -170,8 +170,12 @@ register only, not a clearance search or legal opinion.
   not be started at all with a TSDR-wrapper tool.
 - **Use the purpose-built tool.** `find_similar_marks` screens a proposed name; `search_trademarks`
   filters the register; `get_trademark` supplies a full record; `get_deadlines` computes US
-  federal filing dates to confirm with the USPTO; and `search_id_manual` finds acceptable goods and
-  services wording. Pass `register: "CA"` to the first three to search Canada instead.
+  federal filing dates to confirm with the USPTO; `search_id_manual` finds acceptable goods and
+  services wording; `search_ttab_proceedings` finds oppositions, cancellations, and appeals; and
+  `get_assignments` traces a U.S. mark's recorded assignments, security interests, and releases
+  (recording is voluntary, so a recorded conveyance is not proof of title). Pass `register: "CA"` or
+  `register: "AU"` to the first three to search Canada or Australia instead; Australian records list
+  classes but no goods/services wording.
 - **Budget for multiple calls.** Sample 1 used about ten tool calls for one question. MCP usage draws
   on the same quota as the REST API, so agentic sessions consume it faster than scripted lookups —
   see [Pricing](../README.md#pricing).
