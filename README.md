@@ -1,9 +1,9 @@
-# Goalie IP Trademark MCP Server (USPTO, Canada, Australia)
+# Goalie IP Trademark MCP Server (USPTO, Canada, UK, Australia)
 
 [![MCP Badge](https://lobehub.com/badge/mcp-full/goalieip-trademark-mcp?theme=light)](https://lobehub.com/mcp/goalieip-trademark-mcp)
 
 A hosted trademark MCP server for Claude, ChatGPT, Cursor, or any MCP client. One endpoint lets an
-agent search the U.S., Canadian, and Australian federal trademark registers, screen a proposed name,
+agent search the U.S., Canadian, UK, and Australian trademark registers, screen a proposed name,
 retrieve full records, check upcoming deadlines, find acceptable goods and services wording, look up
 Trademark Trial and Appeal Board (TTAB) proceedings, and trace a U.S. mark's recorded assignments and
 security interests. It can also search and retrieve the USPTO Trademark Manual of Examining Procedure
@@ -11,13 +11,14 @@ security interests. It can also search and retrieve the USPTO Trademark Manual o
 
 Goalie IP searches its own copies of the registers: a daily-refreshed copy of 14M+ USPTO
 applications and registrations, a weekly-refreshed copy of 2.2M+ Canadian (CIPO) filings, a
-weekly-refreshed copy of IP Australia's register, and daily-refreshed copies of USPTO TTAB proceedings
+daily-refreshed copy of 3.8M+ UK IPO filings, a weekly-refreshed copy of IP Australia's register,
+and daily-refreshed copies of USPTO TTAB proceedings
 and USPTO trademark assignment recordations. The server is ready to use: no package to install,
 integration code to write, or database to run.
 
 - **Screen a proposed name in one call.** Find exact matches, spelling variants, sound-alikes
   (`KWIK` vs. `QUICK`), and the USPTO's own pseudo-mark readings (`EZ` as `EASY`), in the U.S.,
-  Canada, or Australia.
+  Canada, the UK, or Australia.
 - **Search the register, not just known serial numbers.** Filter by mark, owner, goods/services,
   class, status, dates, attorney, and more.
 - **Get deadline answers from a purpose-built tool.** Check one serial number or upcoming dates
@@ -48,7 +49,7 @@ Which marks cover these goods? What is due next? How should I describe my goods?
 | Screen a proposed name for similar marks and sound-alikes | ❌ | ✅ |
 | Search by owner, goods/services, class, status, and dates | ❌ | ✅ |
 | Compute upcoming U.S. federal trademark deadlines | ❌ | ✅ |
-| Search Canada's federal (CIPO) and Australia's (IP Australia) registers | ❌ | ✅ |
+| Search Canada's (CIPO), the UK's (UK IPO), and Australia's (IP Australia) registers | ❌ | ✅ |
 | Look up acceptable goods/services wording (USPTO ID Manual) | ❌ | ✅ |
 | Search TTAB proceedings by party, attorney, or mark | ❌ | ✅ |
 | Trace recorded assignments, security interests, and releases | ❌ | ✅ |
@@ -95,9 +96,9 @@ Always use the `www` host. Some clients drop authorization headers when followin
 
 | Tool | What it does |
 |---|---|
-| `find_similar_marks` | Screen a proposed name for exact matches, spelling variants, sound-alikes, and USPTO pseudo-mark readings, ranked by match strength and related classes. Set `register: "CA"` or `"AU"` to screen Canada or Australia. |
-| `search_trademarks` | Search and filter the U.S. federal register by mark, owner, goods/services, class, status, dates, attorney, and more, or Canada's or Australia's with `register: "CA"` or `"AU"`. Its `fuzzy` mode is a typo-tolerant spelling lookup, not a sound-alike search. |
-| `get_trademark` | Retrieve the full record for one USPTO serial number, or a Canadian or Australian application number. A U.S. record also lists the TTAB proceedings naming the mark and summarizes its recorded assignments. |
+| `find_similar_marks` | Screen a proposed name for exact matches, spelling variants, sound-alikes, and USPTO pseudo-mark readings, ranked by match strength and related classes. Set `register: "CA"`, `"UK"`, or `"AU"` to screen Canada, the UK, or Australia. |
+| `search_trademarks` | Search and filter the U.S. federal register by mark, owner, goods/services, class, status, dates, attorney, and more, or Canada's, the UK's, or Australia's with `register: "CA"`, `"UK"`, or `"AU"`. Its `fuzzy` mode is a typo-tolerant spelling lookup, not a sound-alike search. |
+| `get_trademark` | Retrieve the full record for one USPTO serial number, or a Canadian, UK, or Australian application number. A U.S. record also lists the TTAB proceedings naming the mark and summarizes its recorded assignments. |
 | `get_deadlines` | Compute U.S. federal trademark deadlines for one serial number, or upcoming deadlines across an owner's marks or an attorney's docket. Dates should be confirmed with the USPTO. |
 | `search_id_manual` | Search the USPTO Trademark ID Manual (~72,000 active entries) for pre-approved goods and services wording and its class. |
 | `search_ttab_proceedings` | Search USPTO TTAB proceedings (oppositions, cancellations, extensions of time to oppose, ex parte appeals) by party, attorney or firm, mark, number, type, status, and filing date; a proceeding number returns its docket history. Outcomes are docket entries, not the Board's opinion. |
@@ -124,6 +125,8 @@ owner, goods, dates, or other fields, use `search_trademarks`.
 Is LILAH taken for coffee in class 30?
 
 Is LILAH taken for coffee in Canada?
+
+Is LILAH taken for coffee in the UK?
 
 Has anyone opposed or tried to cancel registration [USPTO registration number]?
 
@@ -158,8 +161,8 @@ See [`examples/prompts.md`](examples/prompts.md) for longer examples and the sha
 | **Official MCP Registry name** | `com.goalieip/trademark` |
 | **Transport** | Streamable HTTP |
 | **Authentication** | OAuth 2.1 or Bearer API key |
-| **Coverage** | U.S. (USPTO), Canadian (CIPO), and Australian (IP Australia) federal trademark applications and registrations; USPTO TTAB proceedings and trademark assignment recordations; USPTO ID Manual and versioned TMEP |
-| **Data source** | Goalie IP's own copies: USPTO register, TTAB, and assignment data refreshed daily; CIPO and IP Australia refreshed weekly |
+| **Coverage** | U.S. (USPTO), Canadian (CIPO), and Australian (IP Australia) federal and UK (UK IPO) trademark applications and registrations; USPTO TTAB proceedings and trademark assignment recordations; USPTO ID Manual and versioned TMEP |
+| **Data source** | Goalie IP's own copies: USPTO register, TTAB, assignment, and UK IPO data refreshed daily; CIPO and IP Australia refreshed weekly |
 | **Data health** | [goalieip.com/data-status](https://www.goalieip.com/data-status) |
 
 The server is published under a `goalieip.com`-verified namespace in the
@@ -176,15 +179,17 @@ tier includes 200 calls per month with no credit card. [Compare plans](https://w
 
 ## Coverage and trust
 
-- **U.S., Canadian, and Australian federal records only.** The tools cover USPTO, CIPO, and IP
-  Australia applications and registrations, one register per call. They do not search state or
+- **U.S., Canadian, UK, and Australian records only.** The tools cover USPTO, CIPO, UK IPO, and IP
+  Australia applications and registrations, one register per call. The UK register includes the
+  comparable UK marks created from EU trade marks at the end of the Brexit transition period, but not
+  the EU register itself or EU member-state registers. They do not search state or
   provincial registrations, unregistered common-law use, other trademark offices, the web,
   marketplaces, social media, or domain names. Deadlines, TTAB proceedings, assignments, the ID
   Manual, and the TMEP are U.S. only.
-- **Goalie IP's copy of the data.** U.S. data is refreshed daily and Canadian and Australian data
-  weekly, so a very recent filing may not appear yet. This is not a live connection to USPTO, CIPO, or
-  IP Australia systems. Goalie IP is not affiliated with or endorsed by the USPTO, CIPO, or IP
-  Australia.
+- **Goalie IP's copy of the data.** U.S. and UK data is refreshed daily and Canadian and Australian
+  data weekly, so a very recent filing may not appear yet. This is not a live connection to USPTO,
+  CIPO, UK IPO, or IP Australia systems, and UK results are not official IPO output. Goalie IP is not
+  affiliated with or endorsed by the USPTO, CIPO, the UK IPO, or IP Australia.
 - **Recorded assignments are not proof of title.** Recording a conveyance with the USPTO is
   voluntary: a transfer, security interest, or release can exist without being recorded, and a
   security interest with no release found is not necessarily still in force.
@@ -193,6 +198,9 @@ tier includes 200 calls per month with no credit card. [Compare plans](https://w
 - **Canadian attribution.** Canadian results carry CIPO's attribution statement: *Contains data
   licensed by Her Majesty the Queen in right of Canada, as represented by the Minister of Industry,
   the minister responsible for the administration of the Canadian Intellectual Property Office.*
+- **UK attribution.** UK results carry the IPO's attribution statement: *Contains public sector
+  information provided by the Intellectual Property Office and licensed under the Open Government
+  Licence v3.0.*
 - **Australian attribution and goods.** Australian results carry IP Australia's attribution: *Source:
   IP Australia, IP RAPID (https://data.gov.au/data/dataset/iprapid), licensed under CC BY 4.0
   (https://creativecommons.org/licenses/by/4.0/). Restructured by Goalie IP.* IP Australia's open data

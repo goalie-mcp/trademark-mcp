@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.goalieip/trademark",
-  "title": "Goalie IP Trademark Search (USPTO, Canada, Australia)",
-  "description": "Search US, Canadian, Australian trademarks; TTAB, assignments, deadlines, ID Manual, TMEP.",
-  "version": "1.3.0",
+  "title": "Goalie IP Trademark Search (USPTO, Canada, UK, Australia)",
+  "description": "Search US, Canadian, UK, Australian trademarks; TTAB, assignments, deadlines, ID Manual, TMEP.",
+  "version": "1.4.0",
   "websiteUrl": "https://www.goalieip.com/mcp",
   "repository": {
     "url": "https://github.com/goalie-mcp/trademark-mcp",
