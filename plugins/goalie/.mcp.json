@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "goalie": {
+      "type": "http",
+      "url": "https://www.goalieip.com/api/mcp"
+    }
+  }
+}

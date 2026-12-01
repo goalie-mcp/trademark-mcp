@@ -1,0 +1,15 @@
+{
+  "name": "goalie-ip",
+  "description": "Goalie IP's trademark search plugin for Claude",
+  "owner": {
+    "name": "Goalie IP Inc.",
+    "url": "https://www.goalieip.com"
+  },
+  "plugins": [
+    {
+      "name": "goalie",
+      "source": "./plugins/goalie",
+      "description": "Search U.S., Canadian, UK, and Australian trademarks, with fifteen trademark research skills"
+    }
+  ]
+}

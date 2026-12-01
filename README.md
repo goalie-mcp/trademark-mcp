@@ -64,6 +64,18 @@ Goalie IP is listed in the [Claude Connectors Directory](https://claude.ai/direc
 and the [ChatGPT plugins directory](https://chatgpt.com/plugins) (search for **Goalie**). Install it
 there and sign in with your Goalie IP account.
 
+### Claude plugin with fifteen trademark skills
+
+This repository is also a Claude plugin marketplace. The [Goalie plugin](plugins/goalie/) bundles the
+server with fifteen skills (name screening, mark strength, office actions, Section 2(d), portfolio
+and ownership reviews, deadlines, and more). In Claude, open **Customize → Plugins → Add → Add
+marketplace** and enter `goalie-mcp/trademark-mcp`. In Claude Code:
+
+```
+/plugin marketplace add goalie-mcp/trademark-mcp
+/plugin install goalie@goalie-ip
+```
+
 ### Claude Code
 
 ```bash
@@ -242,5 +254,6 @@ Read the full [Privacy Policy](https://www.goalieip.com/legal/privacy).
 
 ## License
 
-[MIT](LICENSE) © Goalie IP Inc. This repository documents how to connect to the hosted Goalie IP
-trademark MCP server; the server and underlying data are operated by Goalie IP.
+[MIT](LICENSE) © Goalie IP Inc., including the skills in [`plugins/goalie/`](plugins/goalie/). This
+repository documents how to connect to the hosted Goalie IP trademark MCP server; the server and
+underlying data are operated by Goalie IP.

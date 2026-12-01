@@ -1,0 +1,30 @@
+{
+  "name": "goalie",
+  "displayName": "Goalie",
+  "version": "1.4.0",
+  "description": "Trademark search and research workflows for Claude. Goalie searches its own copies of the U.S. (USPTO), Canadian (CIPO), UK (UK IPO), and Australian (IP Australia) trademark registers, plus USPTO TTAB proceedings, recorded assignments, deadlines, the ID Manual, and the TMEP, and adds fifteen skills for name screening, mark strength, office actions, Section 2(d), portfolio and ownership reviews, deadlines, and more. Research aids, not legal advice; requires a Goalie IP account.",
+  "author": {
+    "name": "Goalie IP Inc.",
+    "url": "https://www.goalieip.com"
+  },
+  "homepage": "https://www.goalieip.com/mcp",
+  "repository": "https://github.com/goalie-mcp/trademark-mcp",
+  "license": "MIT",
+  "keywords": [
+    "trademark",
+    "trademark-search",
+    "uspto",
+    "ttab",
+    "tmep",
+    "cipo",
+    "uk-ipo",
+    "ip-australia",
+    "intellectual-property",
+    "brand-naming"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://www.goalieip.com/docs#mcp",
+  "supportUrl": "https://www.goalieip.com/contact",
+  "privacyPolicyUrl": "https://www.goalieip.com/legal/privacy",
+  "termsOfServiceUrl": "https://www.goalieip.com/legal/terms"
+}
