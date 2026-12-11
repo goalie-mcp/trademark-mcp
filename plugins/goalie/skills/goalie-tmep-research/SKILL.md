@@ -1,6 +1,6 @@
 ---
 name: goalie-tmep-research
-description: Retrieve and explain exact provisions from Goalie's versioned TMEP for a focused U.S. examination or procedure question. Use for citation research when no broader application, office-action, or Section 2(d) workflow is needed.
+description: Retrieve and explain exact TMEP provisions for a focused U.S. trademark examination or procedure question, when no broader application, office-action, or Section 2(d) workflow is needed.
 ---
 
 # Goalie TMEP Research

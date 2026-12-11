@@ -1,6 +1,6 @@
 ---
 name: goalie-application-prep
-description: Review U.S. trademark application intake, filing bases, specimens, internal consistency, and Section 44 or Madrid documents. Use before filing or for application quality control; use goalie-identification-class when only wording or classification is needed.
+description: Review U.S. trademark application intake before filing, including filing bases, specimens, internal consistency, and Section 44 or Madrid documents. For goods/services wording alone, use goalie-identification-class.
 ---
 
 # Goalie Application Preparation

@@ -1,6 +1,6 @@
 ---
 name: goalie-design-search
-description: Plan and run reproducible USPTO design-code and mark-description searches with Goalie. Use when a proposed or cited mark has visual elements; use goalie-name-screening for word-mark screening and goalie-crowded-field when the purpose is weakness evidence.
+description: Run reproducible USPTO design-code and mark-description searches for logos and other visual elements of a mark. For word marks use goalie-name-screening; for weakness evidence, goalie-crowded-field.
 ---
 
 # Goalie Design Search

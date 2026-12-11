@@ -1,6 +1,6 @@
 ---
 name: goalie-section-2d-relatedness
-description: Research a supplied Section 2(d) refusal or conflict, including whether the applicant or a related company now owns the cited registration, with whole-mark, goods/services-relatedness, channel, purchaser, strength, and consent evidence. Use for substantive likelihood-of-confusion research; use goalie-name-screening for preliminary naming and goalie-office-action-response for non-2(d) issues in the same action.
+description: Research a Section 2(d) refusal or other USPTO likelihood-of-confusion question with whole-mark, relatedness, strength, and consent evidence, including whether the applicant now owns the cited registration. For preliminary naming use goalie-name-screening.
 ---
 
 # Goalie Section 2(d) and Relatedness

@@ -1,6 +1,6 @@
 ---
 name: goalie-office-action-response
-description: Analyze a supplied U.S. trademark office action or suspension letter, inventory every issue, and build a sourced response and evidence plan. Use for Section 2(e), specimens, disclaimers, amendments, evidence, and suspension; use goalie-section-2d-relatedness for a substantial Section 2(d) analysis.
+description: Analyze a supplied U.S. trademark office action or suspension letter, inventory every issue, and plan a sourced response. For a substantial Section 2(d) refusal use goalie-section-2d-relatedness.
 ---
 
 # Goalie Office-Action Response

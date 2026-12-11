@@ -9,7 +9,7 @@
     {
       "name": "goalie",
       "source": "./plugins/goalie",
-      "description": "Search U.S., Canadian, UK, and Australian trademarks, with fifteen trademark research skills"
+      "description": "Search U.S., Canadian, UK, and Australian trademarks, with sixteen trademark research skills"
     }
   ]
 }

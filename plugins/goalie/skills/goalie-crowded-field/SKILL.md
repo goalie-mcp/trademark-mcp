@@ -1,6 +1,6 @@
 ---
 name: goalie-crowded-field
-description: Develop U.S. crowded-field evidence for a shared word, phrase, or design element using Goalie records and, with permission, marketplace research. Use for conceptual or commercial weakness; use goalie-name-screening for ordinary clearance and goalie-section-2d-relatedness for a complete refusal analysis.
+description: Develop U.S. crowded-field evidence that a shared word, phrase, or design element is weak, from Goalie records and, with permission, marketplace research. For ordinary clearance use goalie-name-screening.
 ---
 
 # Goalie Crowded Field

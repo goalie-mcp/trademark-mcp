@@ -1,6 +1,6 @@
 ---
 name: trademark-online-use-research
-description: Search the web for whether a name or brand is already in use, and check domains, social handles, app stores, and marketplaces. Use when asked to search the web for a name, find out who is using it online, or capture evidence of use; use goalie-name-screening for federal trademark records. Results are host-browser findings, not Goalie data or a clearance search.
+description: Search the web for whether a name or brand is already in use on websites, domains, social handles, app stores, and marketplaces. Results are host-browser findings, not Goalie data or a clearance search; for trademark records use goalie-name-screening.
 ---
 
 # Trademark Online-Use Research

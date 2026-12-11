@@ -1,6 +1,6 @@
 ---
 name: goalie-mark-strength
-description: Investigate whether a mark itself can be registered: descriptiveness, genericness, surname, geographic, deceptive, informational, and related strength issues. Use for questions like "any problems with this mark?" or Section 2(e) issue spotting; use goalie-name-screening for conflicts with existing marks, goalie-crowded-field for third-party weakness evidence, and goalie-office-action-response when analyzing a complete office action.
+description: Check whether a mark itself can be registered, including descriptive, generic, surname, geographic, deceptive, or informational issues, as in "any problems with this mark?". For conflicts with existing marks use goalie-name-screening.
 ---
 
 # Goalie Mark Strength

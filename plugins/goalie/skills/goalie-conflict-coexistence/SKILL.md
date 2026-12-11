@@ -1,6 +1,6 @@
 ---
 name: goalie-conflict-coexistence
-description: Write trademark conflict-intake memos and organize conflict facts, chronologies, and consent, coexistence, or settlement issues using Goalie and supplied documents. Use whenever asked for a conflict or intake memo or chronology, even when the facts come from a watch notice, and for an existing dispute or possible agreement; use goalie-watch-opposition only to decide whether a watch hit should be ignored, monitored, investigated, or reviewed, and goalie-section-2d-relatedness for examination-focused confusion research.
+description: Write trademark conflict-intake memos and chronologies, and organize an existing dispute or a consent, coexistence, or settlement agreement, including memos built from a watch notice. To triage a watch hit only, use goalie-watch-opposition.
 ---
 
 # Goalie Conflict and Coexistence

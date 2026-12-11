@@ -1,6 +1,6 @@
 ---
 name: goalie-ownership-transactions
-description: Review trademark owner/entity consistency, recorded assignments and chain of title, security interests and releases, transaction diligence, and license quality-control issues. Use for ownership cleanup, liens, or deals; use goalie-portfolio-review for ordinary portfolio health and reporting, and goalie-section-2d-relatedness for a Section 2(d) refusal, even one the applicant may overcome by owning the cited registration.
+description: Review trademark ownership, including owner-name consistency, recorded assignments and chain of title, security interests and releases, deal diligence, and licenses. For a Section 2(d) refusal, even one overcome by owning the cited mark, use goalie-section-2d-relatedness.
 ---
 
 # Goalie Ownership and Transactions

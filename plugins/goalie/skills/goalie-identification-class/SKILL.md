@@ -1,6 +1,6 @@
 ---
 name: goalie-identification-class
-description: Draft, check, classify, and organize U.S. trademark goods/services wording with Goalie's USPTO ID Manual. Use for identifications and multiclass worksheets; use goalie-application-prep when owner, filing basis, specimens, or foreign documents are the main issue.
+description: Draft, check, and classify U.S. trademark goods/services wording with the USPTO ID Manual, including multiclass worksheets. For owner, filing basis, or specimen issues use goalie-application-prep.
 ---
 
 # Goalie Identification and Class

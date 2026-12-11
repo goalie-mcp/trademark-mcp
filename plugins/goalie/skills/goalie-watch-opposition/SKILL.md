@@ -1,6 +1,6 @@
 ---
 name: goalie-watch-opposition
-description: Triage watch notices and potential U.S. oppositions using Goalie records, dates, and supplied evidence. Use to decide what to ignore, monitor, investigate, or send for legal review; use goalie-docket-deadlines for calendar-only requests and goalie-conflict-coexistence for a conflict-intake memo, chronology, existing dispute, or negotiation.
+description: Triage trademark watch notices and potential U.S. oppositions to decide what to ignore, monitor, investigate, or send for legal review. For calendars use goalie-docket-deadlines; for a conflict memo or existing dispute, goalie-conflict-coexistence.
 ---
 
 # Goalie Watch and Opposition

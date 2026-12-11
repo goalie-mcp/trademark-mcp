@@ -1,6 +1,6 @@
 ---
 name: goalie-name-screening
-description: Screen proposed names for conflicts with existing U.S., Canadian, UK, or Australian trademark records, using spelling, sound, component, and meaning variants. Use for "is this name taken?" or comparing naming candidates; use goalie-mark-strength when the question is whether the mark itself is descriptive, a surname, geographic, or otherwise weak, and goalie-crowded-field for weakness evidence about a shared element.
+description: Screen proposed names for conflicts with U.S., Canadian, UK, or Australian trademark records, using spelling, sound, and meaning variants, as in "is this name taken?". For whether a mark is descriptive or weak, use goalie-mark-strength.
 ---
 
 # Goalie Name Screening with Variants

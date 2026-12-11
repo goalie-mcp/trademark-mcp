@@ -1,6 +1,6 @@
 ---
 name: goalie-docket-deadlines
-description: Review actionable U.S. trademark dates (USPTO and TTAB), trademark docket changes, maintenance, statements of use, office-action timing, and opposition watch dates with Goalie. Use for what is due or changed on trademarks, including a trademark docket briefing; not for court, litigation, patent, or other non-trademark dockets; use goalie-portfolio-review for broader portfolio health or reporting and goalie-office-action-response for substantive response analysis.
+description: Find what is due or changed on U.S. trademarks (USPTO and TTAB), including docket briefings, maintenance, statements of use, office-action and opposition dates. Not for court, patent, or other dockets; for portfolio health use goalie-portfolio-review.
 ---
 
 # Goalie Trademark Docket and Deadlines

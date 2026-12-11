@@ -17,13 +17,9 @@ Use this framework to classify and weigh evidence, not to give a dispositive leg
 
 In *Juice Generation, Inc. v. GS Enterprises LLC*, 794 F.3d 1334 (Fed. Cir. 2015), the Federal Circuit held that the Board inadequately assessed numerous third-party marks incorporating PEACE and LOVE for restaurant services or food products and inadequately considered the marks as a whole. Use can bear on commercial strength, while registrations can show the sense in which a component is used and whether it has a recognized descriptive or suggestive significance. *Jack Wolfskin*, citing *Juice Generation*, describes such extensive evidence of third-party use and registrations as "powerful on its face," even where the specific extent and impact of the usage has not been established (797 F.3d at 1373-74). Do not discount a substantial showing merely because sales or exposure figures are missing, and do not overstate a thin one.
 
-Primary source: [Federal Circuit opinion](https://www.cafc.uscourts.gov/opinions-orders/s14-1853.opinion.7-16-2015.1.pdf)
-
 ## Jack Wolfskin
 
 In *Jack Wolfskin Ausrustung Fur Draussen GmbH & Co. KGAA v. New Millennium Sports, S.L.U.*, 797 F.3d 1363 (Fed. Cir. 2015), the Federal Circuit found that extensive evidence of third-party paw-print registrations and internet use for clothing supported a relatively narrow scope for the shared paw-print component. The composite marks still had to be compared as wholes rather than by disregarding the KELME wording.
-
-Primary source: [Federal Circuit opinion](https://www.cafc.uscourts.gov/opinions-orders/14-1789.opinion.8-17-2015.1.pdf)
 
 ## Current USPTO guidance
 
